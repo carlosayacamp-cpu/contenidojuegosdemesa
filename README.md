@@ -9,7 +9,7 @@ Contenido (preguntas y temas) de los juegos de mesa para la tele. Las apps lo le
 | Archivo | Tablero | Preguntas |
 |---|---|---|
 | `carrera-del-saber/preguntas.json` | Carrera del Saber (cultura general) | 1000 (unas 167 por tema) · versión 2 |
-| `carrera-del-saber/preguntas-biblia.json` | Lecciones de la Biblia | 1000 (unas 167 por tema) · versión 4 · basadas en el libro *Lecciones que aprendo de la Biblia* |
+| `carrera-del-saber/preguntas-biblia.json` | Lecciones de la Biblia | 1000 (Egipto 140; Profetas, Jesús, Reyes y Cristianos unas 173) · versión 5 · basadas en el libro *Lecciones que aprendo de la Biblia* |
 
 ### Cómo está hecho cada archivo
 

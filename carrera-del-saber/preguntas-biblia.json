@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "fecha": "2026-12-14",
   "tablero": "biblia",
   "titulo": "Lecciones de la Biblia",
@@ -320,34 +320,7 @@
         ["¿Desde qué monte vio Moisés la Tierra Prometida antes de morir?","Nebo","Sinaí","Carmelo","Ararat"],
         ["¿Quién enterró a Moisés?","Jehová","Josué","Aarón","Caleb"],
         ["¿Qué mensaje de Jehová le dio Moisés al faraón?","\"Deja ir a mi pueblo\"","\"Construye un templo\"","\"Dame tu reino\"","\"Vete de Egipto\""],
-        ["¿De qué tribu eran Moisés y Aarón?","Leví","Judá","Benjamín","Rubén"],
-        ["¿Cerca de qué ciudad cuidaban las ovejas los hermanos de José cuando él fue a verlos?","Siquem","Belén","Jericó","Ur"],
-        ["¿Cómo llamaron a José sus hermanos cuando lo vieron venir a lo lejos?","\"Ese soñador\"","\"El pequeño pastor\"","\"El príncipe\"","\"El cazador\""],
-        ["¿A cuántos de sus hijos envió Jacob a Egipto a comprar comida la primera vez?","10","12","2","7"],
-        ["¿De qué acusó José a sus hermanos la primera vez que llegaron a Egipto?","De ser espías","De robar ovejas","De mentir sobre su edad","De no pagar"],
-        ["¿En qué lugar vivía Job?","Uz","Ur","Egipto","Canaán"],
-        ["¿Qué pueblo le robó a Job las vacas, los toros y los burros?","Los sabeos","Los filisteos","Los egipcios","Los romanos"],
-        ["¿Quiénes le robaron los camellos a Job?","Los caldeos","Los sabeos","Los madianitas","Los moabitas"],
-        ["¿Cómo murieron los hijos de Job?","Se les cayó encima la casa donde comían","En una guerra","En un naufragio","De hambre"],
-        ["¿Qué le prohibió Jehová a Satanás cuando le dejó poner a prueba a Job?","Matarlo","Hablarle","Quitarle los animales","Mirarlo"],
-        ["¿Cómo se llamaba la mamá de Moisés?","Jokébed","Míriam","Séfora","Raquel"],
-        ["¿Qué hizo Moisés con el cuerpo del egipcio que mató?","Lo escondió en la arena","Lo echó al Nilo","Lo llevó al faraón","Lo enterró en una cueva"],
-        ["¿Cuántos años vivió Moisés en Madián?","40","7","20","80"],
-        ["¿Qué hizo Moisés cuando le dio miedo junto al arbusto en llamas?","Se tapó la cara","Salió corriendo","Se subió a un árbol","Se quedó dormido"],
-        ["¿Por dónde agarró Moisés la serpiente para que volviera a ser un bastón?","Por la cola","Por la cabeza","Por el cuello","No la agarró"],
-        ["¿Qué hicieron los egipcios con las ranas muertas de la segunda plaga?","Muchos montones","Una gran fiesta","Las echaron al mar","Se las comieron"],
-        ["¿De qué salieron los mosquitos de la tercera plaga?","Del polvo del suelo","Del río Nilo","De las nubes","De los árboles"],
-        ["¿Qué lanzó Moisés al aire para que a los egipcios les salieran heridas?","Cenizas","Arena del mar","Agua","Harina"],
-        ["¿Qué quería el faraón que dejaran los israelitas en Egipto después de los tres días de oscuridad?","Sus animales","Sus hijos","Sus tiendas","Sus sandalias"],
-        ["¿Qué le dijo el faraón a Moisés que pasaría si lo volvía a ver?","Que lo mataría","Que lo haría príncipe","Que lo dejaría ir","Que le daría oro"],
-        ["¿A qué hora pasó el ángel de Jehová por las casas de Egipto en la décima plaga?","A medianoche","Al amanecer","Al mediodía","Por la tarde"],
-        ["¿Cuántos hombres israelitas salieron de Egipto, además de mujeres y niños?","600,000","12,000","70","1,000"],
-        ["¿Qué les pasaba a las ruedas de los carros egipcios en medio del mar?","Se salían","Se volvían de oro","Giraban más rápido","Se quemaban"],
-        ["¿Cuánto tiempo después de salir de Egipto llegaron los israelitas al monte Sinaí?","Unos dos meses","Una semana","Diez años","Un día"],
-        ["¿En qué dos cuartos separaba la cortina al tabernáculo?","El Santo y el Santísimo","La cocina y el patio","El salón y la torre","El norte y el sur"],
-        ["¿Por qué tuvo Moisés que decirle al pueblo que no trajera nada más para el tabernáculo?","Ya habían dado más que suficiente","Nadie quería ayudar","Se acabó el oro de Egipto","El faraón lo prohibió"],
-        ["¿De qué madera era el arca del pacto?","De acacia","De cedro","De roble","De pino"],
-        ["¿Con qué se compararon los 10 espías miedosos frente a la gente de Canaán?","Con saltamontes","Con hormigas","Con ratones","Con ovejas"]
+        ["¿De qué tribu eran Moisés y Aarón?","Leví","Judá","Benjamín","Rubén"]
       ]
     },
     "rey": {
@@ -519,7 +492,14 @@
         ["¿Cuántos años tenía David cuando empezó a reinar?","30","12","17","50"],
         ["¿De dónde trajo David madera de cedro para el templo?","De Tiro y Sidón","De Egipto","De Babilonia","De Moab"],
         ["¿A qué país huyó Jeroboán cuando el rey Salomón quiso matarlo?","Egipto","Asiria","Moab","Persia"],
-        ["¿A cuántos soldados filisteos vencieron Jonatán y su escudero en una colina?","20","300","2","1,000"]
+        ["¿A cuántos soldados filisteos vencieron Jonatán y su escudero en una colina?","20","300","2","1,000"],
+        ["¿De quién era hijo Boaz, el esposo de Rut?","De Rahab","De Noemí","De Débora","De Ana"],
+        ["¿Cuántos hijos más tuvo Ana después de Samuel?","Tres hijos y dos hijas","Ninguno","Uno","Doce"],
+        ["¿Cuántas veces oyó Samuel la voz antes de que Elí entendiera que lo llamaba Jehová?","3","1","7","10"],
+        ["¿Cómo se llamaba el sobrino de David que entró con él de noche al campamento de Saúl?","Abisái","Jonatán","Abner","Natán"],
+        ["¿Qué pasó cuando Salomón terminó de orar en la dedicación del templo?","Cayó fuego del cielo y quemó las ofrendas","Empezó a llover","Tembló la tierra","Se cayó una columna"],
+        ["¿Quién corrió más rápido que el carro del rey Acab cuando empezó a llover?","Elías","Eliseo","Jehú","Abdías"],
+        ["¿Por qué no quiso Nabot venderle su viñedo al rey Acab?","La Ley no permitía vender la tierra heredada de los padres","Le pedía muy poco dinero","Ya se lo había vendido a otro","No le caía bien el rey"]
       ]
     },
     "pro": {
@@ -692,7 +672,14 @@
         ["¿Qué hizo Ciro para que su ejército pudiera llegar a las puertas de Babilonia?","Desvió el río","Derribó las murallas","Construyó un puente","Cavó un túnel"],
         ["¿Qué día del mes de adar decía la ley de Hamán que debían matar a los judíos?","El 13","El 1","El 14","El 30"],
         ["¿Cuánto tiempo duró el viaje de Esdras y su grupo hasta Jerusalén?","Cuatro meses","Cuatro días","Cuatro años","Un fin de semana"],
-        ["¿Qué cargo le dio el rey Artajerjes a Nehemías antes de que fuera a Jerusalén?","Gobernador de Judá","Sumo sacerdote","Jefe del ejército","Rey de Israel"]
+        ["¿Qué cargo le dio el rey Artajerjes a Nehemías antes de que fuera a Jerusalén?","Gobernador de Judá","Sumo sacerdote","Jefe del ejército","Rey de Israel"],
+        ["¿Cuántos años tenía Josías cuando empezó a destruir los ídolos y altares del país?","20","8","16","40"],
+        ["En el sueño de Nabucodonosor, ¿de qué eran el abdomen y los muslos de la estatua?","De cobre","De oro","De plata","De barro"],
+        ["¿Dónde paseaba Nabucodonosor cuando presumió de haber construido Babilonia?","En la azotea de su palacio","En un barco","En el templo","En el desierto"],
+        ["¿Qué le ofreció Belsasar a Daniel si leía las palabras de la pared?","Un collar de oro y ser el tercero más importante del reino","Un caballo blanco","Volver a Jerusalén","Casarse con su hija"],
+        ["¿Cuántos días hacía que el rey no llamaba a Ester cuando ella decidió ir a verlo?","30","3","7","100"],
+        ["¿Qué hizo Nehemías en silencio justo antes de pedirle permiso al rey?","Oró","Lloró","Cantó","Escribió una carta"],
+        ["¿Cuántos días duró la fiesta de las Cabañas que celebraron con Esdras?","7","1","40","3"]
       ]
     },
     "jes": {
@@ -865,7 +852,14 @@
         ["¿Cómo se llama la reunión en la que los seguidores de Jesús lo recuerdan cada año?","La Cena del Señor","La Fiesta de las Cabañas","El Pentecostés","La Gran Asamblea"],
         ["¿Qué les pasó a los hombres que fueron a arrestar a Jesús cuando él dijo \"Soy yo\"?","Retrocedieron y cayeron al suelo","Se fueron corriendo","Se arrodillaron a adorarlo","Se quedaron dormidos"],
         ["¿A qué sacerdote llevaron primero a Jesús después de arrestarlo?","Anás","Caifás","Zacarías","Elí"],
-        ["¿Qué le dijo Jesús a Pilato sobre su Reino?","Que no era parte de este mundo","Que estaba en Roma","Que empezaría al día siguiente","Que era de Herodes"]
+        ["¿Qué le dijo Jesús a Pilato sobre su Reino?","Que no era parte de este mundo","Que estaba en Roma","Que empezaría al día siguiente","Que era de Herodes"],
+        ["¿Qué hizo Jesús justo después de salir del agua del Jordán al bautizarse?","Oró a Jehová","Se fue a dormir","Comió pan","Se fue a Egipto"],
+        ["Según le dijo Jesús, ¿cuántas veces había estado casada la samaritana?","5","1","2","Ninguna"],
+        ["¿De qué región eran casi todos los apóstoles, igual que Jesús?","Galilea","Egipto","Roma","Samaria"],
+        ["Según Jesús, ¿qué le dará el Padre con mucha más razón a quien se lo pida?","Espíritu santo","Mucho dinero","Una casa grande","Fama"],
+        ["¿Cuántos días esperó Jesús antes de ir a Betania cuando supo que Lázaro estaba enfermo?","2","7","40","Ninguno"],
+        ["¿Por qué decía un hombre en el patio de Caifás que Pedro andaba con Jesús?","Porque hablaba como los galileos","Porque llevaba una red","Porque era muy alto","Porque cargaba una espada"],
+        ["¿Qué hizo Pedro cuando Juan dijo \"¡Es el Señor!\" desde la barca?","Se lanzó al agua y nadó a la orilla","Se escondió","Siguió pescando","Se quedó dormido"]
       ]
     },
     "cri": {
@@ -1037,7 +1031,13 @@
         ["¿Cuántos ancianos vio Juan alrededor del trono de Jehová?","24","12","7","70"],
         ["¿Qué llevaban los ancianos que estaban alrededor del trono?","Ropas blancas y una corona de oro","Armaduras","Ropa de pastor","Mantos rojos"],
         ["¿Qué decía el ángel que Juan vio volando por toda la Tierra?","\"Honren a Dios y denle gloria\"","\"Corran a esconderse\"","\"Ya no hay esperanza\"","\"Vayan al templo\""],
-        ["¿En qué se convertirá la Tierra cuando venga el Reino de Dios?","En un paraíso","En un desierto","En un mar","En una gran ciudad"]
+        ["¿En qué se convertirá la Tierra cuando venga el Reino de Dios?","En un paraíso","En un desierto","En un mar","En una gran ciudad"],
+        ["¿Qué animales vio Pedro en su visión en Jope?","Animales que los judíos tenían prohibido comer","Leones y osos","Solo ovejas","Peces de colores"],
+        ["¿Qué entendió Pedro en la casa de Cornelio?","Que Dios no es parcial y acepta a gente de todas las naciones","Que debía volver a pescar","Que Cornelio era rey","Que no debía predicar más"],
+        ["¿Por qué ciudades de Asia Menor predicaron Pablo y Bernabé en su primer viaje?","Derbe, Listra e Iconio","Roma, Atenas y Corinto","Belén, Nazaret y Jericó","Ur, Harán y Babel"],
+        ["¿Qué le gritó Pablo al carcelero de Filipos cuando se abrieron las puertas?","\"¡No te hagas daño! ¡Todos estamos aquí!\"","\"¡Corran!\"","\"¡Llamen a los soldados!\"","\"¡Nos vamos a Roma!\""],
+        ["¿A qué ciudad se fue Pablo cuando hubo problemas en Berea?","Atenas","Damasco","Tarso","Jope"],
+        ["¿Cuántos años vivió Pablo en la casa alquilada de Roma, vigilado por un soldado?","2","10","1","40"]
       ]
     }
   }
