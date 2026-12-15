@@ -9,7 +9,7 @@ Contenido (preguntas y temas) de los juegos de mesa para la tele. Las apps lo le
 | Archivo | Tablero | Preguntas |
 |---|---|---|
 | `carrera-del-saber/preguntas.json` | Carrera del Saber (cultura general) | 450 (75 por tema) |
-| `carrera-del-saber/preguntas-biblia.json` | Lecciones de la Biblia | 150 (25 por tema) |
+| `carrera-del-saber/preguntas-biblia.json` | Lecciones de la Biblia | 301 (unas 50 por tema) · fuentes en `fuentes-biblia.md` |
 
 ### Cómo está hecho cada archivo
 
@@ -33,6 +33,7 @@ Contenido (preguntas y temas) de los juegos de mesa para la tele. Las apps lo le
 - **Al cambiar algo, sube `version` en 1.** La tele solo descarga si la versión es más nueva que la que ya tiene.
 - Cuidado con las comas: entre preguntas va una coma, después de la última no. Si el archivo queda mal escrito, la tele lo ignora y sigue usando las preguntas que ya tenía.
 - Temas del tablero general: sin religión, supersticiones, astrología, magia ni juegos de azar. Las preguntas de cultura general y de nivel familiar.
+- Para agregar, pon las preguntas nuevas **junto a las que ya están** (no las borres): la tele usa exactamente lo que trae el archivo.
 - Las cuentas de matemáticas de Ciencia las inventa el juego al momento; no van aquí.
 
 ### Cómo llega a la tele
