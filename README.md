@@ -34,3 +34,10 @@ Contenido (preguntas y temas) de los juegos de mesa para la tele. Las apps lo le
 - Cuidado con las comas: entre preguntas va una coma, después de la última no. Si el archivo queda mal escrito, la tele lo ignora y sigue usando las preguntas que ya tenía.
 - Temas del tablero general: sin religión, supersticiones, astrología, magia ni juegos de azar. Las preguntas de cultura general y de nivel familiar.
 - Las cuentas de matemáticas de Ciencia las inventa el juego al momento; no van aquí.
+
+### Cómo llega a la tele
+1. Edita el archivo aquí en GitHub (botón del lápiz), sube `version` en 1 y guarda («Commit changes»).
+2. Espera unos 5 minutos (GitHub tarda en mostrar el cambio).
+3. En la tele, en el menú de inicio de Carrera del Saber: **Preguntas → Actualizar**. Dice qué versión bajó y cuántas preguntas tiene.
+
+Se necesita la app 1.6.0 o más nueva.
