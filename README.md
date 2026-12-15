@@ -1,2 +1,36 @@
 # contenidojuegosdemesa
-contenido juegos de mesa
+
+Contenido (preguntas y temas) de los juegos de mesa para la tele. Las apps lo leen desde aquí, así que se puede agregar o corregir preguntas sin reinstalar el juego.
+
+> Este repositorio es **público**: cualquiera con el enlace puede ver las preguntas. Así la tele lo puede leer sin contraseña. No pongas aquí nada privado.
+
+## Carrera del Saber
+
+| Archivo | Tablero | Preguntas |
+|---|---|---|
+| `carrera-del-saber/preguntas.json` | Carrera del Saber (cultura general) | 450 (75 por tema) |
+| `carrera-del-saber/preguntas-biblia.json` | Lecciones de la Biblia | 150 (25 por tema) |
+
+### Cómo está hecho cada archivo
+
+```json
+{
+  "version": 1,
+  "temas": {
+    "geo": {
+      "nombre": "Geografía",
+      "corto": "Geografía",
+      "preguntas": [
+        ["¿Pregunta?", "Respuesta correcta", "Incorrecta", "Incorrecta", "Incorrecta"]
+      ]
+    }
+  }
+}
+```
+
+- Cada pregunta va en un renglón: **primero el texto, luego la respuesta correcta y después 3 incorrectas**. El juego revuelve las respuestas.
+- Cada tablero tiene **6 temas** con claves fijas (Carrera del Saber: `geo`, `his`, `cie`, `dep`, `art`, `ent`; Biblia: `com`, `egi`, `rey`, `pro`, `jes`, `cri`). Se les puede cambiar el `nombre` y el `corto` (el que sale en la casilla), pero no la clave.
+- **Al cambiar algo, sube `version` en 1.** La tele solo descarga si la versión es más nueva que la que ya tiene.
+- Cuidado con las comas: entre preguntas va una coma, después de la última no. Si el archivo queda mal escrito, la tele lo ignora y sigue usando las preguntas que ya tenía.
+- Temas del tablero general: sin religión, supersticiones, astrología, magia ni juegos de azar. Las preguntas de cultura general y de nivel familiar.
+- Las cuentas de matemáticas de Ciencia las inventa el juego al momento; no van aquí.
